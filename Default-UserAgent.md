@@ -6,7 +6,7 @@ iPhone, iPod, Android.\*Mobile, dream, CUPCAKE, Windows Phone, IEMobile.\*Touch,
 
 ## Tablet PC
 
-iPad, Kindle, Silk, Android(?!.\*Mobile), Windows.*Touch, PlayBook, Tablet.*Gecko
+iPad, Kindle, Silk, Android(?!.\*Mobile), Windows.\*Touch, PlayBook, Tablet.*Gecko
 
 ## Mobile Phone
 
