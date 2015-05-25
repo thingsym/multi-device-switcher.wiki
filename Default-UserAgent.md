@@ -2,11 +2,11 @@ Enter Comma-separated values (csv) format by UserAgent option.
 
 ## Smart Phone
 
-iPhone, iPod, Android.*Mobile, dream, CUPCAKE, Windows Phone, IEMobile.*Touch, webOS, BB10.*Mobile, BlackBerry.*Mobile, Mobile.*Gecko
+iPhone, iPod, Android.\*Mobile, dream, CUPCAKE, Windows Phone, IEMobile.\*Touch, webOS, BB10.\*Mobile, BlackBerry.\*Mobile, Mobile.\*Gecko
 
 ## Tablet PC
 
-iPad, Kindle, Silk, Android(?!.*Mobile), Windows.*Touch, PlayBook, Tablet.*Gecko
+iPad, Kindle, Silk, Android(?!.\*Mobile), Windows.*Touch, PlayBook, Tablet.*Gecko
 
 ## Mobile Phone
 
